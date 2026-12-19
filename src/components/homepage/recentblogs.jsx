@@ -121,21 +121,22 @@ import ArrowBtn from "./arrowbtn";
 export default function RecentBlogs() {
   const blogs = [
     {
+      id: "blog8",
+      title: "Rethinking Silence & Strength",
+      authors: "Rimisha Gupta",
+      excerpt:
+        "What if the loudest thing you ever said was nothing at all? Sounds strange, right? We often mistake silence for weakness, but what if it holds more power than words ever could? Maybe it's time to see silence for what it really is!",
+      img: "/blog/Blog8/blog8-poster-img.png",
+      mobileImg: "/blog/Blog8/blog8-mobileposter-img.png",
+      imagePosition: "top",
+    },
+    {
       id: "blog7",
       title: "Language Segregation: A Silent Divider in a Loud World",
       authors: "Aswathi Pillai, Rania Abbas",
       excerpt:
         "Ever felt left out just because you didn't speak the 'right' language? Read and find out how language segregation works in real life and why it's worth talking about it.",
       img: "/blog/Blog7/blog7-poster-img.png",
-      imagePosition: "top",
-    },
-    {
-      id: "blog6",
-      title: "हिंसेची सावली",
-      authors: "Chaitanya Kulkarni",
-      excerpt:
-        "Violence leaves a lasting shadow on individuals, yet media often disguises its true form. This blog explores those rare works that confront its bleak reality and lasting impact on characters.",
-      img: "/blog/Blog6/blog6-hp-poster-img.png",
       imagePosition: "top",
     },
   ];
@@ -177,17 +178,37 @@ export default function RecentBlogs() {
                 {/* Image Section */}
                 <div className="relative md:w-2/5 h-52 md:h-full overflow-hidden">
                   <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent z-10"></div>
-                  <Image
-                    src={blog.img}
-                    alt={blog.title}
-                    width={400}
-                    height={220}
-                    className={`w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ${
-                      blog.imagePosition === "top"
-                        ? "object-top"
-                        : "object-center"
-                    }`}
-                  />
+                  {blog.mobileImg ? (
+                    <>
+                      {/* Mobile Image */}
+                      <Image
+                      src={blog.mobileImg}
+                      alt={blog.title}
+                      width={400}
+                      height={220}
+                      className="block md:hidden w-full h-full object-cover object-top"
+                    />
+
+                {/* Desktop Image */}
+                <Image
+                      src={blog.img}
+                      alt={blog.title}
+                      width={400}
+                      height={220}
+                      className="hidden md:block w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700"
+                    />
+                  </>
+                ) : (
+                <Image
+                src={blog.img}
+                alt={blog.title}
+                width={400}
+                height={220}
+                className={`w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ${
+                blog.imagePosition === "top" ? "object-top" : "object-center"
+                }`}
+              />
+            )}
 
                   {/* Floating Tags
                   <div className="absolute top-3 left-3 z-20 flex gap-2">

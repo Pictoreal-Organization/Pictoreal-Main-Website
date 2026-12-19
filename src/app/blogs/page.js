@@ -9,6 +9,14 @@ import ArrowBtn from "@/components/homepage/arrowbtn";
 export default function BlogsPage() {
   const blogs = [
     {
+      id: "blog8",
+      title: "Rethinking Silence & Strength",
+      authors: "Rimisha Gupta",
+      img: "/blog/Blog8/blog8-poster-img.png",
+      excerpt:
+        "What if the loudest thing you ever said was nothing at all? Sounds strange, right? We often mistake silence for weakness, but what if it holds more power than words ever could? Maybe it's time to see silence for what it really is!",
+    },
+    {
       id: "blog7",
       title: "Language Segregation: A Silent Divider in a Loud World",
       authors: "Aswathi Pillai, Rania Abbas",

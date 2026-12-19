@@ -65,6 +65,16 @@ const PictoTalentsPods = () => {
     views: "400",
     youtubeUrl: "https://www.youtube.com/watch?v=fnHqnyboBYo",
     publishDate: "Apr 8, 2026"
+  },
+{
+    id: 3,
+    thumbnail: "/talents-pods/pods3.png",
+    title: "Culture & Conversations with Aurangabadi Musafir",
+    description: `What does it take to turn your love for a city into a journey of discovering its stories, preserving its heritage, and helping others see it differently? 👀`,
+    duration: "42:51",
+    views: "501",
+    youtubeUrl: "https://www.youtube.com/watch?v=lEDzDArhqFg",
+    publishDate: "Oct 21, 2026"
   }];
 
   useEffect(() => {
